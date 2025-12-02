@@ -1,0 +1,7 @@
+{
+  "crawler_url": "http://localhost:4444",
+  "openai_api_key": "",
+  "openai_base_url": "https://api.deepseek.com",
+  "model": "deepseek-reasoner"
+}
+
